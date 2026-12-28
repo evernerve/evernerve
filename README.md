@@ -23,4 +23,5 @@ Three apps, a pill machine and a force sensor driver, from someone trained in ro
 - **Candy Shop** presses pills out of the blister into a seven-day box. A team project, winner of the PEMP Award 2022. Arduino, 3D printing, laser cutting.
 - **[FX29-Python](https://github.com/evernerve/FX29-Python)** reads, calibrates and re-addresses TE's FX29 force sensor over I²C. Python, Raspberry Pi.
 
-Real app screens, 3D models of the hardware, simulated sensor readings. [Photo credits](CREDITS.md)
+Real app screens, 3D models of the hardware, simulated sensor readings.
+[Photo credits](CREDITS.md)
